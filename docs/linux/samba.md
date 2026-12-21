@@ -654,9 +654,12 @@ sudo samba-tool group delete alumnos
 
 ---
 
-## PRÁCTICA 2
+## PRÁCTICA 2 *(opcional)*
 
 ## Servidor de impresión con CUPS y compartición de colas mediante Samba
+
+!!! tip "Práctica opcional"
+    Esta práctica y sus actividades (4, 5 y 6) son **opcionales**: no es obligatorio realizarlas ni entregarlas.
 
 ### Introducción: el servicio de impresión en red
 
@@ -931,13 +934,13 @@ sudo ss -tlnp | grep -E '631|445|139'
 
 !!! example "Tarea"
 
-    **Actividad 4. Instalación del servidor de impresión**
+    **Actividad 4. Instalación del servidor de impresión *(opcional)***
 
     Instala CUPS en un Ubuntu Server, habilita el acceso de administración desde la red y accede a la interfaz web `http://IP:631` desde otro equipo del aula.
 
 !!! example "Tarea"
 
-    **Actividad 5. Alta y gestión de una cola**
+    **Actividad 5. Alta y gestión de una cola *(opcional)***
 
     - Crea una impresora llamada `PRACTICA_<tus_iniciales>` con `lpadmin`. Si no dispones de impresora física, instala el paquete `printer-driver-cups-pdf` para tener una impresora virtual que genera PDF en `~/PDF`.
     - Envía tres trabajos con `lp`.
@@ -946,6 +949,6 @@ sudo ss -tlnp | grep -E '631|445|139'
 
 !!! example "Tarea"
 
-    **Actividad 6. Compartición con Windows**
+    **Actividad 6. Compartición con Windows *(opcional)***
 
     Comparte la cola mediante Samba, instálala en un cliente Windows 10/11 usando la ruta `\\servidor\cola` e imprime una página de prueba. Adjunta las líneas de `/var/log/cups/page_log` que acreditan la impresión.
