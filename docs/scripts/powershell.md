@@ -3,21 +3,7 @@
 !!! abstract "Resultado de aprendizaje"
     Esta unidad trabaja el **RA7** del RD 1629/2009: *Utiliza lenguajes de guiones en sistemas operativos, describiendo su aplicación y administrando servicios del sistema operativo.*
 
-## Programación de Aula
-
-### Planificación Temporal (7 sesiones / 14 horas)
-
-| Sesión | Contenido                                                    |
-| ------ | ------------------------------------------------------------ |
-| 1      | Introducción PowerShell, Creación Primer Script, Comentarios y depuración. |
-| 2      | Comandos básicos, Variables, Tipos de Datos y Operaciones Básicas |
-| 3      | Estructuras condicionales                                    |
-| 4      | Estructuras repetitivas                                      |
-| 5      | Importación de datos                                         |
-| 6      | Funciones                                                     |
-| 7      | Refuerzo y Ampliación                                        |
-
-
+    **Duración:** 14 horas.
 
 ## 1. Introducción
 
